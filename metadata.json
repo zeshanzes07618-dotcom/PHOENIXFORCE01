@@ -1,0 +1,8 @@
+
+{
+  "name": "Phoenix Force Tournament Tracker",
+  "description": "A futuristic, neon-themed gaming dashboard for tracking clan stats, upcoming matches, and combat history with premium animations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
